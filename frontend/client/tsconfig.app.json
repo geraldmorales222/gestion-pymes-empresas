@@ -1,0 +1,20 @@
+// tsconfig.app.json
+
+{
+  "extends": "./tsconfig.json", // Hereda la configuración base
+  "compilerOptions": {
+    "moduleResolution": "node", // Le dice a TS que busque módulos en la carpeta node_modules
+    "esModuleInterop": true,   // Permite la importación de módulos CommonJS (como axios) con la sintaxis de ES6.
+    "target": "ES2020",        // Objetivo moderno para el código (Vite lo soporta)
+    "module": "ESNext",        // Usa el sistema de módulos de ES6
+    "jsx": "react-jsx",        // Habilita el soporte para JSX/TSX
+    "lib": ["DOM", "DOM.Iterable", "ES2021"], // Librerías que usará
+    "rootDir": "src",
+    
+    // Opciones para evitar errores
+    "strict": true,            // Habilita todas las comprobaciones estrictas de tipos (¡Es bueno!)
+    "skipLibCheck": true,      // Ignora la comprobación de tipos en las dependencias (más rápido)
+  },
+  "include": ["src"],          // Archivos a incluir en la compilación
+  "exclude": ["node_modules"]  // Carpetas a excluir
+}

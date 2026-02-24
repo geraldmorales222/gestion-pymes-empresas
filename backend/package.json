@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@types/lodash.debounce": "^4.0.9",
+    "lodash.debounce": "^4.0.8",
+    "lucide-react": "^0.562.0",
+    "recharts": "^3.6.0"
+  },
+  "devDependencies": {
+    "@types/recharts": "^1.8.29"
+  }
+}
